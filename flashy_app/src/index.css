@@ -1,0 +1,48 @@
+:root {
+  font-family: 'Aptos', 'Segoe UI', sans-serif;
+  color: #2c1d15;
+  background:
+    radial-gradient(circle at top left, rgba(255, 197, 149, 0.55), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(125, 222, 216, 0.45), transparent 28%),
+    linear-gradient(180deg, #fff8f2 0%, #f7efe8 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgba(255, 107, 74, 0.35);
+  outline-offset: 3px;
+}
